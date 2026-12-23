@@ -1,0 +1,10 @@
+# Eranaut 公開展示版
+
+> 這個展示版已停止更新:停在 v3.0.0(2026-12-23),不代表 Eranaut 的現況。之後的新功能只在靜謐海域交換所(Aequor Eranos)同好會成員使用的正式版推出。
+
+Eranaut 是 FF14(FFXIV)繁體中文版潛水艇同好會自製的非官方工具。遊戲改版後,這裡的航點、打撈物與配件資料可能過時。
+程式碼、介面設計與文案保留所有權利;第三方資料依各自的授權。參考這裡的功能時請註明出處。
+
+- [停更說明與各版本功能的推出日期](https://demo.eranaut.aequoreranos.com/notice)
+- [資料來源與授權](https://demo.eranaut.aequoreranos.com/licenses)
+- [靜謐海域交換所介紹](https://demo.eranaut.aequoreranos.com/intro)
